@@ -1,0 +1,43 @@
+name: Links
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      # actions/checkout v7.0.1, pinned to its commit SHA
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Check links
+        # lycheeverse/lychee-action v2.9.0, pinned to its commit SHA
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8
+        with:
+          # Excluded hosts block automated clients (HTTP 403) but serve the pages to browsers;
+          # entries on them are checked by hand when added or changed:
+          #   iso.org (ISO/IEC 42001, marked paywalled), consumerfinance.gov (CFPB circulars),
+          #   example.org (format placeholder in CONTRIBUTING.md).
+          # EUR-Lex answers 202 to automated clients, so the accepted range covers all 2xx.
+          args: >-
+            --no-progress
+            --max-retries 3
+            --timeout 30
+            --accept 200..=299,429
+            --exclude "^https://www\.iso\.org/"
+            --exclude "^https://www\.consumerfinance\.gov/"
+            --exclude "^https://example\.org/"
+            README.md CONTRIBUTING.md
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
