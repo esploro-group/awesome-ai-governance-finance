@@ -122,6 +122,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 
 ### Audit trails and observability
 
+- [Langfuse](https://github.com/langfuse/langfuse) - Open-source platform for tracing, evaluating and reviewing LLM and agent applications.
 - [MLflow](https://github.com/mlflow/mlflow) - Platform for tracking experiments, registering models and tracing and evaluating LLM and agent applications.
 - [model-transparency](https://github.com/sigstore/model-transparency) - Sigstore tooling for signing and verifying machine learning models to protect the model supply chain.
 - [OpenLineage](https://github.com/OpenLineage/OpenLineage) - Open standard for collecting data lineage metadata from data pipelines.
