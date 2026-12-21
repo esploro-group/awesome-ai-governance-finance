@@ -125,6 +125,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source platform for tracing, evaluating and reviewing LLM and agent applications.
 - [MLflow](https://github.com/mlflow/mlflow) - Platform for tracking experiments, registering models and tracing and evaluating LLM and agent applications.
 - [model-transparency](https://github.com/sigstore/model-transparency) - Sigstore tooling for signing and verifying machine learning models to protect the model supply chain.
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) - Apache-2.0 verifier, specification and conformance corpus for validating signed evidence archives from AI interactions (maintained by NeoMundi).
 - [OpenLineage](https://github.com/OpenLineage/OpenLineage) - Open standard for collecting data lineage metadata from data pipelines.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation that records LLM calls, prompts and responses as traces.
 - [OpenTelemetry GenAI Semantic Conventions](https://github.com/open-telemetry/semantic-conventions-genai) - Standard attribute names for recording generative AI and agent activity in telemetry.
