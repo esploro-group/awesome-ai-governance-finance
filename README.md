@@ -128,7 +128,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 - [OpenLineage](https://github.com/OpenLineage/OpenLineage) - Open standard for collecting data lineage metadata from data pipelines.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation that records LLM calls, prompts and responses as traces.
 - [OpenTelemetry GenAI Semantic Conventions](https://github.com/open-telemetry/semantic-conventions-genai) - Standard attribute names for recording generative AI and agent activity in telemetry.
-- [regulog](https://github.com/esploro-group/regulog) - Compliance check adapters for agent frameworks with an audit trail and replayable proof records (maintained by the list authors).
+- [regulog](https://github.com/esploro-group/regulog) - Compliance check adapters for agent frameworks with an audit trail and proof records that can be checked again later (maintained by the list authors).
 - [regulus](https://github.com/esploro-group/regulus) - Audit trail, retention, kill switch and model-risk tiering for agents built on Google ADK (maintained by the list authors).
 
 ### Model risk, fairness and explainability
