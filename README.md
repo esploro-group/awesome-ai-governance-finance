@@ -154,6 +154,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 - [Moonshot](https://github.com/aiverify-foundation/moonshot) - AI Verify Foundation tool for benchmarking and red-teaming LLM applications.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Command-line tool for testing prompts, agents and retrieval pipelines, including red-team scans, in CI.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft framework for automated red teaming of generative AI systems.
+- [regllm](https://github.com/esploro-group/regllm) - Builds cited training and test data from financial regulation text for fine-tuning services, with a deterministic grader that scores model answers on citations, grounding in the source text and Yes/No verdicts (maintained by the list authors).
 - [Spellwarden](https://github.com/spellwarden-ai/spellwarden) - Command-line scanner that checks agent skills, MCP server configurations and agent cards for security issues before an agent loads them.
 
 ## Research, benchmarks and datasets
