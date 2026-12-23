@@ -20,7 +20,7 @@ An entry is accepted when all of the following hold:
 
 - Use the project's or document's own name.
 - Write one plain-language sentence that says what it is or does. Keep it factual: no superlatives ("best", "leading", "powerful"), no marketing, no pricing.
-- Regulation entries start the description with a jurisdiction tag in backticks: `INTL`, `EU`, `UK`, `US`, `AU`, `CA`, `HK`, `IN`, `SG`. Add a new two-letter code if needed.
+- Regulation entries start the description with a jurisdiction tag in backticks: `INTL`, `EU`, `UK`, `US`, `AU`, `CA`, `HK`, `IN`, `KR`, `NZ`, `SG`. Add a new two-letter code if needed.
 - Prefer the repository URL for tooling and the regulator's landing page for documents.
 - Keep entries in **alphabetical order** within their section (case-insensitive).
 
