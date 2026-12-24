@@ -6,7 +6,7 @@ Banks, insurers, asset managers and payment firms now use AI to score credit, fl
 
 You do not need to be an engineer to use this list. Regulation and framework entries are readable documents. Tooling entries are software projects that a technical team, or an AI coding assistant working with you, can install and try.
 
-Entries are listed alphabetically within each section. Regulation entries carry a jurisdiction tag: `INTL` (international bodies), `EU`, `UK`, `US`, `AU`, `CA`, `HK`, `IN` and `SG`. Nothing here is legal advice; always read the primary source.
+Entries are listed alphabetically within each section. Regulation entries carry a jurisdiction tag: `INTL` (international bodies), `EU`, `UK`, `US`, `AU`, `CA`, `HK`, `IN`, `KR`, `NZ` and `SG`. Nothing here is legal advice; always read the primary source.
 
 ## Contents
 
@@ -36,11 +36,11 @@ Laws, rules and supervisory publications that apply to, or set expectations for,
 
 ### International
 
-- [BCBS - Digitalisation of finance](https://www.bis.org/bcbs/publ/d575.htm) - `INTL` Basel Committee report (May 2024) on the risks that AI, machine learning and other digital technologies create for banks and bank supervisors.
-- [BIS Annual Economic Report 2024, Chapter III - Artificial intelligence and the economy](https://www.bis.org/publ/arpdf/ar2024e3.htm) - `INTL` Bank for International Settlements chapter on what AI means for central banks, financial stability and supervision.
+- [BCBS - Digitalisation of finance](https://www.bis.org/publications/digitalisation-finance) - `INTL` Basel Committee report (May 2024) on the risks that AI, machine learning and other digital technologies create for banks and bank supervisors.
+- [BIS Annual Economic Report 2024, Chapter III - Artificial intelligence and the economy](https://www.bis.org/publications/aer-2024/artificial-intelligence-economy-implications-central-banks) - `INTL` Bank for International Settlements chapter on what AI means for central banks, financial stability and supervision.
 - [FSB - Monitoring Adoption of Artificial Intelligence and Related Vulnerabilities in the Financial Sector](https://www.fsb.org/2025/10/monitoring-adoption-of-artificial-intelligence-and-related-vulnerabilities-in-the-financial-sector/) - `INTL` Financial Stability Board report (October 2025) on indicators supervisors can use to track AI adoption and related risks.
 - [FSB - The Financial Stability Implications of Artificial Intelligence](https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/) - `INTL` Financial Stability Board report (November 2024) covering third-party concentration, model risk, cyber risk and market correlation from AI use.
-- [FSI Insights No 63 - Regulating AI in the financial sector](https://www.bis.org/fsi/publ/insights63.htm) - `INTL` BIS Financial Stability Institute paper (December 2024) comparing how financial authorities are applying existing rules and new AI rules.
+- [FSI Insights No 63 - Regulating AI in the financial sector](https://www.bis.org/publications/fsi-insight-63-regulating-ai-financial-sector-recent-developments-and-main-challenges) - `INTL` BIS Financial Stability Institute paper (December 2024) comparing how financial authorities are applying existing rules and new AI rules.
 
 ### European Union
 
@@ -75,7 +75,7 @@ Laws, rules and supervisory publications that apply to, or set expectations for,
 
 - [APRA - Letter to Industry on Artificial Intelligence (AI)](https://www.apra.gov.au/news-and-publications/apra-letter-industry-artificial-intelligence-ai) - `AU` Prudential regulator's letter (April 2026) to all APRA-regulated entities setting out common weaknesses and expectations for AI governance, risk management and operational resilience.
 - [ASIC 26-092MR - Open letter to AFS licensees and market participants](https://download.asic.gov.au/media/xhrf1w0e/26-092mr-open-letter-to-afs-licensees-and-market-participants.pdf) - `AU` Letter (May 2026) telling licensees and their boards to strengthen cyber resilience now as frontier AI models increase the speed and scale of cyber threats.
-- [ASIC REP 798 - Beware the gap: Governance arrangements in the face of AI innovation](https://asic.gov.au/regulatory-resources/find-a-document/reports/rep-798-beware-the-gap-governance-arrangements-in-the-face-of-ai-innovation/) - `AU` Review of how Australian financial services and credit licensees govern their AI use.
+- [ASIC REP 798 - Beware the gap: Governance arrangements in the face of AI innovation](https://www.asic.gov.au/regulatory-resources/find-a-document/reports/rep-798-beware-the-gap-governance-arrangements-in-the-face-of-ai-innovation/) - `AU` Review of how Australian financial services and credit licensees govern their AI use.
 - [FSC - AI Guidelines in the Financial Sector (2026 update)](https://www.fsc.go.kr/eng/pr010101/87140) - `KR` Financial Services Commission release (June 2026) on updated self-regulatory guidelines with seven principles for AI use by all financial companies, effective 22 June 2026.
 - [FSC - Verification System for AI-driven Credit Scoring Model and AI Security Guideline](https://www.fsc.go.kr/eng/pr010101/79824) - `KR` Financial Services Commission release (April 2023) on verifying credit bureaus' AI credit scoring models and on a security guideline for developing AI models and chatbots.
 - [HKMA - Consumer Protection in respect of Use of Generative Artificial Intelligence](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20241107-1-EN) - `HK` Circular (August 2024) extending HKMA consumer protection principles to customer-facing generative AI, including opt-out and human intervention.
@@ -121,7 +121,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 
 ### Policy as code and compliance checks
 
-- [carveout](https://github.com/esploro-group/carveout) - Fail-closed regulation checks with hash-pinned provisions and decisions checked by the Lean 4 kernel (maintained by the list authors).
+- [carveout](https://github.com/esploro-group/carveout) - Fail-closed regulation checks that quote hash-pinned provisions, with optional certificates checked by the Lean 4 kernel (maintained by the list authors).
 - [Cedar](https://github.com/cedar-policy/cedar) - Policy language and evaluation engine for fine-grained authorisation decisions.
 - [FINOS AI Governance Framework MCP Server](https://github.com/finos/aigf-mcp-server) - Model Context Protocol server that gives AI assistants access to the FINOS AI Governance Framework's risks and mitigations.
 - [Gemara](https://github.com/gemaraproj/gemara) - Machine-readable data model linking compliance requirements to technical evidence for automated risk assessment.
@@ -132,7 +132,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source platform for tracing, evaluating and reviewing LLM and agent applications.
 - [MLflow](https://github.com/mlflow/mlflow) - Platform for tracking experiments, registering models and tracing and evaluating LLM and agent applications.
 - [model-transparency](https://github.com/sigstore/model-transparency) - Sigstore tooling for signing and verifying machine learning models to protect the model supply chain.
-- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) - Apache-2.0 verifier, specification and conformance corpus for validating signed evidence archives from AI interactions (maintained by NeoMundi).
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) - Verifier, specification and conformance corpus for checking the integrity and signatures of AI evidence archives issued by NeoMundi's hosted service (maintained by NeoMundi).
 - [OpenLineage](https://github.com/OpenLineage/OpenLineage) - Open standard for collecting data lineage metadata from data pipelines.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation that records LLM calls, prompts and responses as traces.
 - [OpenTelemetry GenAI Semantic Conventions](https://github.com/open-telemetry/semantic-conventions-genai) - Standard attribute names for recording generative AI and agent activity in telemetry.
@@ -165,7 +165,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 - [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft framework for automated red teaming of generative AI systems.
 - [regllm](https://github.com/esploro-group/regllm) - Builds cited training and test data from financial regulation text for fine-tuning services, with a deterministic grader that scores model answers on citations, grounding in the source text and Yes/No verdicts (maintained by the list authors).
 - [serum](https://github.com/agentskillspro/serum) - Command-line tool that ranks LLMs on domain test batteries, including finance and legal ones, and fails CI on behaviour regressions, with signed scorecards and an offline mode (maintained by the list authors' affiliates).
-- [Spellwarden](https://github.com/spellwarden-ai/spellwarden) - Command-line scanner that checks agent skills, MCP server configurations and agent cards for security issues before an agent loads them.
+- [Spellwarden](https://github.com/spellwarden-ai/spellwarden) - Command-line scanner that checks agent skills, MCP server configurations and agent cards for security issues before an agent loads them (maintained by Spellwarden).
 
 ## Research, benchmarks and datasets
 
