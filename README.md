@@ -172,6 +172,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 ### Papers
 
 - [AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents](https://arxiv.org/abs/2410.09024) - Benchmark of harmful multi-step agent tasks used to test whether agents refuse misuse.
+- [CyberSecEval 2: A Wide-Ranging Cybersecurity Evaluation Suite for Large Language Models](https://arxiv.org/abs/2404.13161) - Benchmark suite measuring LLM security risks, including prompt injection and code interpreter abuse.
 - [Datasheets for Datasets](https://arxiv.org/abs/1803.09010) - Proposes standard documentation describing how a dataset was created, composed and intended to be used.
 - [Large Language Models in Finance: A Survey](https://arxiv.org/abs/2311.10723) - Survey of LLM applications in finance with a decision framework for adoption.
 - [Model Cards for Model Reporting](https://arxiv.org/abs/1810.03993) - Proposes short documents reporting a model's intended use, performance and evaluation across groups.
