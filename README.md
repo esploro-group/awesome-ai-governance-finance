@@ -155,6 +155,7 @@ Software that puts governance controls into practice. Each entry is an open-sour
 ### Evaluation and red teaming
 
 - [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - Library for testing models against evasion, poisoning, extraction and inference attacks.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Pytest plugin that checks recorded AI agent traces and tool calls offline, including privacy checks.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Framework for writing unit-test-style evaluations of LLM outputs and agents.
 - [Dioptra](https://github.com/usnistgov/dioptra) - NIST test platform for characterising the trustworthiness of AI models.
 - [garak](https://github.com/NVIDIA/garak) - Scanner that probes LLMs for vulnerabilities such as prompt injection, data leakage and jailbreaks.
